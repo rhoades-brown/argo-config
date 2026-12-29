@@ -3,7 +3,7 @@ kind: Cluster
 metadata:
   name: immich-cluster
 spec:
-  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:16-0.3.0
+  imageName: ghcr.io/tensorchord/cloudnative-vectorchord:16-0.4.2
   instances: 1
   enableSuperuserAccess: true
   superuserSecret:
@@ -30,6 +30,6 @@ spec:
       ensure: present
     - name: vchord
       ensure: present
-      version: 0.3.0
+      version: 0.4.2
     - name: earthdistance
       ensure: present
